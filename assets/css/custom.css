@@ -1,0 +1,127 @@
+/* Custom styles for Yehor Kunakh CV website */
+:root{--cv-accent:#18d26e;--cv-ink:#20252b;--cv-muted:#68717c;--cv-soft:#f4f7f6}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Poppins",sans-serif}
+h1,h2,h3,h4,h5,h6{font-family:"Raleway",sans-serif;font-weight:700;letter-spacing:-.02em}
+p{line-height:1.8;color:inherit}
+a{transition:color .2s ease,background .2s ease}
+a:hover{color:var(--cv-accent)}
+button,.cv-form button{border:0;border-radius:8px;padding:12px 22px;background:var(--cv-accent);color:#102017;font-weight:700;transition:transform .2s,filter .2s}
+button:hover,.cv-form button:hover{filter:brightness(1.08);transform:translateY(-2px)}
+button:active,.cv-form button:active{transform:translateY(0) scale(.98)}
+.header{box-shadow:0 4px 24px rgba(0,0,0,.14)}
+.navmenu a{font-weight:600}.navmenu a:hover,.navmenu .active{color:var(--cv-accent)}
+.hero{min-height:100vh;background:radial-gradient(circle at 50% 35%,#252a30 0%,#111418 55%,#08090b 100%)}
+.hero .hero-profile{position:relative;inset:auto;display:block;width:230px;height:230px;object-fit:cover;object-position:center 35%;border-radius:50%;border:5px solid rgba(255,255,255,.2);margin:0 auto 22px;z-index:2}
+.section{scroll-margin-top:90px}.section-title{margin-bottom:34px}
+.about .content,.resume-item,.project-card,.service-panel{border-radius:16px;padding:24px;background:#fff;box-shadow:0 8px 30px rgba(20,30,40,.07);border:1px solid rgba(20,30,40,.06)}
+.about img{width:100%;max-height:420px;object-fit:cover;object-position:center 25%;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.resume-item{margin-bottom:20px;border-left:3px solid var(--cv-accent);padding:20px 24px}.resume-item h4{font-size:19px}
+.skill{margin:18px 0}.skill .progress{height:9px;border-radius:10px}
+.cv-note,.section-intro{font-size:.92rem;color:var(--cv-muted);margin-top:18px}
+/* Competency module */
+.competency-module{padding:30px;border-radius:20px;background:#fff;box-shadow:0 12px 40px rgba(20,35,50,.1);border:1px solid #e7ecef}
+.competency-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}.module-kicker{font-size:11px;font-weight:800;letter-spacing:.13em;color:#168a52}.competency-heading h3{margin:6px 0;font-size:25px}.competency-heading p{margin:0;color:var(--cv-muted)}.module-icon{width:54px;height:54px;border-radius:16px;background:#e5f8ed;color:#168a52;display:grid;place-items:center;font-size:25px;flex:none}
+.xp-overview{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.xp-stat{background:#f4f8f7;border:1px solid #e8efec;border-radius:12px;padding:16px}.xp-stat span,.skill-statistics span{display:block;color:var(--cv-muted);font-size:13px}.xp-stat strong{display:block;font-size:22px;margin-top:5px;color:#202a32}.xp-progress-wrap{margin:22px 0}.xp-progress-label{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-bottom:9px}.xp-track{height:12px;border-radius:20px;background:#e7ecef;overflow:hidden}.xp-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#18a86a,#18d26e);transition:width .35s ease}
+.skill-statistics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:16px 0;border-top:1px solid #e8ecef;border-bottom:1px solid #e8ecef}.skill-statistics>div{padding:0 12px;border-right:1px solid #e8ecef}.skill-statistics>div:last-child{border:0}.skill-statistics strong{font-size:22px;color:#202a32}
+.kanban-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}.kanban-column{padding:14px;border-radius:14px;min-height:190px}.kanban-column.planned{background:#f1f4f8}.kanban-column.progress{background:#edf5ff}.kanban-column.completed{background:#eaf8f0}.kanban-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.kanban-title h4{font-size:15px;margin:0}.kanban-title span{font-size:12px;background:#fff;padding:3px 9px;border-radius:20px}.skill-card{background:#fff;border:1px solid #e4e9ed;border-radius:10px;padding:12px;margin-bottom:10px;box-shadow:0 3px 10px rgba(20,30,40,.04)}.skill-card strong{font-size:14px;display:block}.skill-card .skill-xp{font-size:12px;color:#168a52;font-weight:700}.skill-card select{width:100%;margin-top:8px;border:1px solid #dce3e7;border-radius:7px;padding:6px;font-size:12px;background:#fff;color:#28313a}.module-note{font-size:12px;color:var(--cv-muted);margin:16px 0 0}
+/* Projects and graphs */
+.project-card{height:100%;padding:18px}.project-card h3{font-size:19px;margin:16px 0 8px}.project-card p{font-size:14px;color:var(--cv-muted);margin:0}.chart-frame{background:linear-gradient(135deg,#f5faf7,#eef4f8);border-radius:12px;padding:12px}.chart-frame svg{width:100%;height:auto}.chart-axis{stroke:#8c9aa4;stroke-width:2;fill:none}.chart-line{stroke:#159b60;stroke-width:4;fill:none;stroke-linecap:round}.chart-line-alt{stroke:#4389c8}.chart-dots circle{fill:#159b60}.chart-bar{fill:#36b77b}.chart-frame text{font-size:10px;fill:#59656e}
+/* Services, lists and table */
+.services{position:relative;isolation:isolate;overflow:hidden}.services:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,rgba(24,210,110,.07),rgba(44,130,200,.09),rgba(24,210,110,.07));background-size:200% 200%;animation:serviceGradient 12s ease infinite}@keyframes serviceGradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.service-panel{height:100%}.service-panel h3,.service-media h3{font-size:20px;margin-bottom:14px}.service-table{width:100%;border-collapse:collapse;text-align:center;font-size:13px}.service-table th{background:#1b9e61;color:white;padding:12px}.service-table td{padding:12px;border-bottom:1px solid #e5ebea}.service-table tbody tr:nth-child(even){background:#f1f7f4}.service-table tbody tr:hover{background:#e3f5eb}.custom-list{padding-left:0;list-style:none}.custom-list>li{position:relative;padding:8px 10px 8px 30px;border-bottom:1px solid #edf0f1}.custom-list>li:before{content:"✓";position:absolute;left:7px;color:#159b60;font-weight:800}.custom-list.ordered{counter-reset:service-steps}.custom-list.ordered>li{counter-increment:service-steps}.custom-list.ordered>li:before{content:counter(service-steps);width:19px;height:19px;line-height:19px;text-align:center;border-radius:50%;background:#dff5e8;color:#12683f;font-size:11px}.custom-list ul{margin-top:7px;padding-left:20px;list-style:circle;color:#65717a}.service-media{margin-top:28px;padding:22px;border-radius:16px;background:#fff;box-shadow:0 8px 30px rgba(20,30,40,.07)}.video-frame{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* Contact form */
+.contact-intro{max-width:780px;margin:0 auto 20px;text-align:center}.contact-intro p{color:var(--cv-muted)}.cv-form{max-width:900px;margin:auto;padding:28px;background:#fff;border:1px solid #e5ece8;border-radius:18px;box-shadow:0 10px 35px rgba(20,30,40,.08)}.form-grid,.rating-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.cv-form label{display:block;font-size:13px;font-weight:600;color:#34404a}.cv-form input:not([type=range]){display:block;width:100%;margin-top:7px;padding:11px 12px;border:1px solid #d7e0dc;border-radius:8px;background:#fbfdfc;color:#202a32;outline:none}.cv-form input:focus{border-color:#18b66b;box-shadow:0 0 0 3px rgba(24,210,110,.12)}.cv-form input.invalid{border-color:#d94b4b;background:#fffafa}.field-error{display:block;min-height:16px;color:#c63838;font-size:11px;font-weight:400;margin-top:4px}.full-field{grid-column:1/-1}.rating-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px}.rating-grid output{color:#159b60;font-weight:800}.rating-grid input{display:block;width:100%;accent-color:#18b66e;margin-top:12px}.form-actions{display:flex;gap:10px;margin-top:20px}.cv-form button:disabled{opacity:.45;cursor:not-allowed;transform:none;filter:none}.cv-form .button-outline{background:#eef3f0;color:#34404a}.form-result{margin-top:20px;padding:0}.form-result:not(:empty){padding:16px;background:#f1faf4;border-left:3px solid #18b66e;border-radius:8px}.form-result p{margin:4px 0;font-size:14px}
+@media(max-width:767px){.competency-module{padding:18px}.xp-overview,.skill-statistics{grid-template-columns:1fr}.skill-statistics>div{border-right:0;border-bottom:1px solid #e8ecef;padding:9px 0}.kanban-board{grid-template-columns:1fr}.form-grid,.rating-grid{grid-template-columns:1fr}.full-field{grid-column:auto}.xp-progress-label{font-size:12px}.competency-heading h3{font-size:21px}.hero .hero-profile{width:190px;height:190px}}
+
+.about{position:relative;isolation:isolate;overflow:hidden}.about-shapes{position:absolute;right:5%;top:12%;width:150px;height:150px;z-index:-1;pointer-events:none}.about-shape{position:absolute;display:block;opacity:.18}.about-shape.circle{width:78px;height:78px;border:8px solid #18d26e;border-radius:50%;right:8px;top:5px;animation:floatShape 6s ease-in-out infinite}.about-shape.triangle{width:0;height:0;border-left:38px solid transparent;border-right:38px solid transparent;border-bottom:68px solid #3286c8;left:0;bottom:5px;animation:spinShape 12s linear infinite}@keyframes floatShape{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-16px) scale(1.08)}}@keyframes spinShape{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+
+/* Readable text on light content panels */
+.about .content,
+.about .content p,
+.about .content li,
+.about .content span,
+.about .content strong,
+.about .content h2,
+.about .content h3,
+.about .content h4 {
+  color: #263238 !important;
+}
+.about .content p {
+  color: #46515b !important;
+}
+.about .content ul {
+  color: #263238;
+}
+.about .content li i {
+  color: #18a86a !important;
+}
+
+/* Global contrast fixes for every CV section and content card */
+.section-title h2,
+.section-title p,
+.section-title .description-title,
+.section-title .description-text {
+  color: #f5f7f8 !important;
+}
+
+/* All light cards use dark readable text, not the template's inherited white text */
+.about .content,
+.about .content *,
+.resume-item,
+.resume-item *,
+.project-card,
+.project-card *,
+.service-panel,
+.service-panel *,
+.service-media,
+.service-media *,
+.competency-module,
+.competency-module *,
+.cv-form,
+.cv-form *,
+.form-result,
+.form-result * {
+  color: #263238;
+}
+
+.about .content p,
+.resume-item p,
+.project-card p,
+.service-panel p,
+.service-media p,
+.competency-module p,
+.cv-form p,
+.form-result p,
+.about .content li,
+.resume-item li,
+.project-card li,
+.service-panel li,
+.service-media li {
+  color: #46515b !important;
+}
+
+.about .content h1, .about .content h2, .about .content h3,
+.resume-item h1, .resume-item h2, .resume-item h3, .resume-item h4,
+.project-card h1, .project-card h2, .project-card h3,
+.service-panel h1, .service-panel h2, .service-panel h3, .service-panel h4,
+.service-media h1, .service-media h2, .service-media h3,
+.competency-module h1, .competency-module h2, .competency-module h3,
+.cv-form h1, .cv-form h2, .cv-form h3 {
+  color: #202a32 !important;
+}
+
+/* Keep green accents and form feedback visible */
+.about .content a, .resume-item a, .project-card a,
+.service-panel a, .service-media a, .competency-module a {
+  color: #087d49 !important;
+}
+.cv-form .field-error { color: #c62828 !important; }
+.cv-form button { color: #102017 !important; }
+.cv-form .button-outline { color: #34404a !important; }
+.service-table th { color: #ffffff !important; }
+.service-table td { color: #35414a !important; }
+.skill-card, .skill-card * { color: #28313a; }
+.skill-card .skill-xp { color: #087d49 !important; }
+.skill-card select { color: #28313a !important; }
